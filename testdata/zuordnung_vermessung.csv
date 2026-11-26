@@ -1,0 +1,11 @@
+dxf_layer;ziellayer;flaeche
+0;;nein
+BAUM;baum;nein
+BORD;bordstein;nein
+BORD_NEU;bordstein;nein
+DEFPOINTS;;nein
+GEB;gebaeude;ja
+HP;hoehenpunkte;nein
+SCHACHT;schacht;nein
+TEXT_PNR;beschriftung;nein
+ZAUN;zaun;nein

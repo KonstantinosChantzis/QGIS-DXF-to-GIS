@@ -1,0 +1,18 @@
+[general]
+name=DXF-zu-GIS
+qgisMinimumVersion=3.28
+qgisMaximumVersion=4.99
+description=Converts CAD drawings (DXF) into a GeoPackage with layer and field mapping and a chosen coordinate system | Wandelt CAD-Zeichnungen (DXF) mit Layer- und Feldzuordnung in ein GeoPackage um
+about=DXF-zu-GIS converts a DXF file (for example a survey plan from a surveying office) into a GeoPackage. The plugin lists all DXF layers with the number of points, lines and polygons. For each DXF layer you choose a target layer (empty = not converted, several DXF layers can go into one target layer) and whether closed polylines become polygons. DXF fields (layer, handle, text, line type) can be kept and renamed. The coordinate system is set (default EPSG:25832), Z values can be kept or saved as a height field. One GeoPackage layer is created for each target layer and geometry type, plus a protocol table. The mapping can be saved as CSV and used again. Interface in German and English. | DXF-zu-GIS wandelt eine DXF-Datei (z. B. einen Lageplan aus dem Vermessungsbüro) in ein GeoPackage um. Für jeden DXF-Layer wird ein Ziellayer gewählt (leer = nicht übernehmen) und ob geschlossene Polylinien Flächen werden. DXF-Felder können übernommen und umbenannt werden, Koordinatensystem wählbar, Zuordnung als CSV speicherbar.
+version=1.0.0
+author=Konstantinos Chantzis
+email=costashantzis@gmail.com
+homepage=https://github.com/KonstantinosChantzis/QGIS-DXF-to-GIS
+repository=https://github.com/KonstantinosChantzis/QGIS-DXF-to-GIS
+tracker=https://github.com/KonstantinosChantzis/QGIS-DXF-to-GIS/issues
+changelog=1.0.0 First version: layer mapping, field mapping, closed polylines to polygons, coordinate system, GeoPackage with protocol, mapping as CSV, German/English interface
+tags=dxf,cad,geopackage,conversion,surveying,layer mapping,survey plan,Vermessung
+category=Vector
+icon=icon.png
+experimental=False
+deprecated=False
