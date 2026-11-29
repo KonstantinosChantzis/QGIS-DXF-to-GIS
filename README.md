@@ -2,7 +2,7 @@
 
 [English](#qgis-dxf-zu-gis--cad-dxf-to-geopackage-with-layer-and-field-mapping) | [Deutsch](#deutsch)
 
-**DXF-zu-GIS** is a QGIS plugin (Python / PyQGIS) that converts **CAD drawings (DXF)** – for example a survey plan from a surveying office – into a **GeoPackage**. For each DXF layer you choose a **target layer**, decide whether **closed polylines become polygons**, choose which **DXF fields** are kept and set the **coordinate system**. The result is one GeoPackage layer per target layer and geometry type, plus a **protocol table** – ready for QGIS, ArcGIS or a database.
+**DXF-zu-GIS** is a QGIS plugin (Python / PyQGIS), published in the [official QGIS Plugin Repository](https://plugins.qgis.org/plugins/dxf_zu_gis/), that converts **CAD drawings (DXF)** – for example a survey plan from a surveying office – into a **GeoPackage**. For each DXF layer you choose a **target layer**, decide whether **closed polylines become polygons**, choose which **DXF fields** are kept and set the **coordinate system**. The result is one GeoPackage layer per target layer and geometry type, plus a **protocol table** – ready for QGIS, ArcGIS or a database.
 
 ![DXF-zu-GIS test result: 46 DXF features in 10 DXF layers converted into 8 target layers](images/00_testergebnis_vorschau.png)
 
@@ -53,6 +53,8 @@ The repository contains a fictitious survey plan of a street in Essen (`testdata
 ---
 
 ## Installation
+
+**From the QGIS Plugin Repository (recommended):** QGIS → **Plugins → Manage and Install Plugins → All** → search for **DXF-zu-GIS** → **Install Plugin**
 
 **From ZIP:**
 1. Download this repository as ZIP (**Code → Download ZIP**) and unpack it
@@ -134,7 +136,7 @@ MIT License – see [LICENSE](LICENSE)
 
 [English](#qgis-dxf-zu-gis--cad-dxf-to-geopackage-with-layer-and-field-mapping) | [Deutsch](#deutsch)
 
-**DXF-zu-GIS** ist ein QGIS-Plugin (Python / PyQGIS), das **CAD-Zeichnungen (DXF)** – zum Beispiel einen Lageplan aus dem Vermessungsbüro – in ein **GeoPackage** umwandelt. Für jeden DXF-Layer wird ein **Ziellayer** gewählt, festgelegt, ob **geschlossene Polylinien Flächen werden**, welche **DXF-Felder** übernommen werden und welches **Koordinatensystem** gilt. Ergebnis ist ein GeoPackage-Layer je Ziellayer und Geometrietyp sowie eine **Protokolltabelle** – direkt nutzbar in QGIS, ArcGIS oder einer Datenbank.
+**DXF-zu-GIS** ist ein QGIS-Plugin (Python / PyQGIS), veröffentlicht im [offiziellen QGIS-Plugin-Repository](https://plugins.qgis.org/plugins/dxf_zu_gis/), das **CAD-Zeichnungen (DXF)** – zum Beispiel einen Lageplan aus dem Vermessungsbüro – in ein **GeoPackage** umwandelt. Für jeden DXF-Layer wird ein **Ziellayer** gewählt, festgelegt, ob **geschlossene Polylinien Flächen werden**, welche **DXF-Felder** übernommen werden und welches **Koordinatensystem** gilt. Ergebnis ist ein GeoPackage-Layer je Ziellayer und Geometrietyp sowie eine **Protokolltabelle** – direkt nutzbar in QGIS, ArcGIS oder einer Datenbank.
 
 ![DXF-zu-GIS Testergebnis: 46 DXF-Objekte in 10 DXF-Layern in 8 Ziellayer umgewandelt](images/00_testergebnis_vorschau.png)
 
@@ -185,6 +187,8 @@ Das Repository enthält einen fiktiven Lageplan einer Straße in Essen (`testdat
 ---
 
 ## Installation
+
+**Aus dem QGIS-Plugin-Repository (empfohlen):** QGIS → **Erweiterungen → Erweiterungen verwalten und installieren → Alle** → nach **DXF-zu-GIS** suchen → **Erweiterung installieren**
 
 **Aus ZIP:**
 1. Dieses Repository als ZIP herunterladen (**Code → Download ZIP**) und entpacken
